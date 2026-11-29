@@ -5,7 +5,7 @@
 
 button {
     padding: 10px 20px;
-    transition: transform 0.3s ;
+    transition: transform 0.3s;
 }
 
 button:hover {
@@ -28,6 +28,7 @@ body {
     flex: 7;
     position: relative;
     background: #000000;
+    z-index: 1;
 }
 
 #img {
@@ -54,16 +55,20 @@ h2 {
     margin: 0;
 }
 
+#flag {
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
 
 #game {
     flex: 3;
-    background: #ffffff;
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
     align-items: center;
     padding: 20px 0;
-    z-index: -1;
     position: relative;
 }
 
@@ -95,6 +100,10 @@ h2 {
 
 }
 
+#score {
+    font-size: 20px;
+
+}
 
 #reset {
     border: none;
@@ -120,15 +129,17 @@ h2 {
     justify-content: center;
     /* выравнивание НЕ по главной оси */
     align-items: center;
-    transition: 0.3s;
-    
+    transition: 2s;
+
     z-index: 10;
     position: fixed;
     width: 100%;
     height: 100%;
-    background-image: url("countries/germany/germania3.jpg");
+    background-image: url("countries/canada/0 (1).jpg");
     background-size: cover;
     background-position: center;
+
+
 }
 
 #startModal button {
@@ -149,12 +160,76 @@ h2 {
 }
 
 #startModal form {
-    background-color: #8900d823;
-    backdrop-filter: blur(20px);
+
+    background-color: #ffffff2a;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
     text-align: center;
     padding: 25px;
-    border-radius: 25px;
-    border: 7px solid rgba(0, 0, 0, 0.363);
-    box-shadow: 0 7px 20px #00000077;
+    box-shadow: 0 0 20px #3b82f6;
+}
 
+#startModal p {
+    font-size: 50px;
+    color: #000000;
+    margin: 25px
+}
+
+@media (max-width: 768px) {
+
+    body {
+        flex-direction: column;
+    }
+
+
+    #pickture {
+        flex: 4;
+        width: 100%;
+    }
+
+
+    #game {
+        flex: 6;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+
+    h2 {
+        font-size: 28px;
+        top: 15px;
+        white-space: normal;
+    }
+
+    #timer {
+        font-size: 32px;
+    }
+
+    #buttons button {
+        font-size: 20px;
+        padding: 10px 0;
+        width: 60%;
+    }
+
+    #reset {
+        font-size: 20px;
+    }
+
+    #score {
+        font-size: 16px;
+    }
+
+    #startModal form {
+        width: 95%;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    #startModal h1 {
+        font-size: 50px;
+    }
+
+    #startModal p {
+        font-size: 25px;
+    }
 }
