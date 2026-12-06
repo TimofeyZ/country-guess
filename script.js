@@ -1,12 +1,14 @@
 import { countries } from "./countries.js";
 let y = 0
 let game = document.getElementById("game")
+let flag = document.getElementById("flag")
 let flags = []
 for (let i = 0; i < 10; i++) {
     const element = document.createElement("img");
     element.src = "4x3/0 (" + Math.floor(Math.random() * 271 + 1) + ").svg"
+    element.style.zIndex = 0
     flags.push(element)
-    game.appendChild(element)
+    flag.appendChild(element)
     function fall() {
         element.style.left = Math.floor(Math.random() * game.offsetWidth) + "px"
         let time = Math.floor(Math.random() * 50000 + 5000)
@@ -104,7 +106,9 @@ function startTimer() {
 
 
     }, 1000);
+
 }
+
 let trueAnswer
 function getcountry() {
     buttons.innerHTML = ""
